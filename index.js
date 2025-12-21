@@ -53,6 +53,22 @@ app.delete("/delete", (req, res)=>{
 
 // Articles Endpoints 
 
+// app.post("/articles", async (req, res) => {
+//     const newArticle = new Article;
+    
+//     const articleTitle = req.body.articleTitle
+//     const articleBody = req.body.articleBody
+
+//     newArticle.title = articleTitle
+//     newArticle.body = articleBody
+//     newArticle.numberOfLikes = "0";
+//     await newArticle.save();
+
+//     res.json(newArticle);
+// })
+
+// Articles Endpoints 
+
 app.post("/articles", async (req, res) => {
     const newArticle = new Article;
     
